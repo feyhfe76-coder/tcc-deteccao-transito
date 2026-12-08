@@ -1,0 +1,7 @@
+modelo,precisao,mediana_ms,p95_ms,dist_60kmh_mediana_m,dist_60kmh_p95_m,dist_100kmh_mediana_m,dist_100kmh_p95_m,mediana_acima_de_33.3ms
+RT-DETR-L,FP32,29.66,35.39,0.494,0.59,0.824,0.983,nao
+RT-DETR-L,FP16,25.18,34.2,0.42,0.57,0.699,0.95,nao
+YOLO26m,FP32,10.41,15.54,0.173,0.259,0.289,0.432,nao
+YOLO26m,FP16,11.44,14.53,0.191,0.242,0.318,0.404,nao
+Faster R-CNN v2,FP32,59.63,61.62,0.994,1.027,1.656,1.712,sim
+Faster R-CNN v2,FP16,38.5,45.2,0.642,0.753,1.069,1.256,sim

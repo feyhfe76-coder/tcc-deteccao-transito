@@ -1,0 +1,7 @@
+previsto \ real,car,truck,bus,person,traffic sign,fundo
+car,14433,148,37,5,2,2122
+truck,160,598,44,0,2,256
+bus,24,26,220,0,0,57
+person,9,1,1,1454,1,449
+traffic sign,5,0,0,3,4282,1672
+fundo,5002,248,78,988,2052,0
